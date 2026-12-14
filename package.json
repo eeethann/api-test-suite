@@ -1,0 +1,16 @@
+{
+  "name": "api-test-suite",
+  "version": "0.1.0",
+  "private": true,
+  "description": "API tests in JavaScript with Playwright: response schemas, login tokens, paging, error cases and two documented defects, against a public demo API.",
+  "scripts": {
+    "test": "playwright test",
+    "test:c0": "playwright test --grep @C0",
+    "lint": "node --check playwright.config.js && node scripts/check-syntax.js"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "ajv": "^8.17.1",
+    "ajv-formats": "^3.0.1"
+  }
+}
